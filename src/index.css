@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #F8F6F1;
+    --bg-studio: #EFECE5;
+    --surface-card: #FFFFFF;
+    --surface-warm: #F5F1EA;
+    --surface-beige: #DED3C6;
+    --accent-lavender: #9B8AB8;
+    --accent-lavender-soft: #F7EDFF;
+    --accent-deep-purple: #53436E;
+    --accent-dusty-rose: #C88991;
+    --accent-rose-soft: #FDF0F2;
+    --text-charcoal: #282828;
+    --text-muted: #78736D;
+    --border-hairline: #EAE5DC;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-studio);
+    color: var(--text-charcoal);
+    font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal chip carousels & mobile frame scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
